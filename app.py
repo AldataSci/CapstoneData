@@ -249,8 +249,8 @@ filtered_stations['cluster_label'] = filtered_stations['danger_cluster'].map({
     2: "Cluster 2 — Medium-High",
     3: "Cluster 3 — Most Dangerous"
 })
-
-fig_map = px.scatter_mapbox(
+# Made edit to Claude.. 
+fig_map = px.scatter_map(
     filtered_stations,
     lat="latitude", lon="longitude",
     color="cluster_label",
@@ -276,7 +276,8 @@ fig_map = px.scatter_mapbox(
         "crimes_per_million": "Crimes / Million Riders",
         "borough":            "Borough",
     },
-    mapbox_style="carto-darkmatter",
+    # Made edit to Claude
+    map_style="carto-darkmatter",
     zoom=10,
     center={"lat": 40.73, "lon": -73.95},
     height=520,
