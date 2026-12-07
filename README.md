@@ -28,7 +28,7 @@ Capstone project, M.S. in Data Science, CUNY School of Professional Studies (202
 | Median crimes per million riders | 6.2 | 10.2 |
 
 - Median crimes per million riders rose about **1.6x** from 2019 to 2022.
-- Ridership at the matched stations fell about 40%, while complaints fell about 8%.
+- At the 307 stations matched in both years, ridership fell about 40%, while complaints fell about 9%.
 - **Atlantic Av** (Brooklyn) and **Broad Channel** (Queens) had the highest crime per rider in both years.
 - Grand larceny was the most common felony in both years: about 30% of felony complaints in 2019 and 28% in 2022.
 
@@ -36,7 +36,7 @@ Capstone project, M.S. in Data Science, CUNY School of Professional Studies (202
 
 | Dataset | Source | What I used |
 |---|---|---|
-| NYPD Complaint Data Historic | [NYC Open Data](https://data.cityofnewyork.us/Public-Safety/NYPD-Complaint-Data-Historic/qgea-i56i) (8M+ records) | Complaints in the subway jurisdiction, 2019 and 2022 |
+| NYPD Complaint Data Historic | [NYC Open Data](https://data.cityofnewyork.us/Public-Safety/NYPD-Complaint-Data-Historic/qgea-i56i) (8M+ records) | Complaints at subway locations, 2019 and 2022 |
 | MTA annual subway ridership by station | `2023 Subway Tables.csv` (covers 2018 to 2023) | The 2019 and 2022 columns |
 
 ## Method
